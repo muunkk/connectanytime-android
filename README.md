@@ -1,5 +1,7 @@
 # ConnectAnytime for Android
 
+> **Moved:** ConnectAnytime for Android now lives in [muunkk/connectanytime-mobile](https://github.com/muunkk/connectanytime-mobile) (`android/`), and new releases are published there. This repository is archived and read-only; open issues were moved there. Release 0.1.5 here already points the in-app updater at the new repository.
+
 One-tap Connect/Disconnect for the NYU Shanghai VPN, without Cisco Secure Client.
 Save your NetID and password once. Tap Connect and approve Duo on your phone.
 
